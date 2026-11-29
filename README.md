@@ -5,6 +5,15 @@ sofort in 3D sehen, Projekt speichern und als FiveM-Ressource exportieren.
 
 Dieses Repository enthält **nur die Beta-Downloads** (unter [Releases](../../releases)) – keinen Quellcode.
 
+
+## Einblick
+
+![Startseite von NiMa Clothing Studio](screenshots/startseite.png)
+
+![Männlicher Freemode-Ped mit Original-T-Shirt in der 3D-Vorschau](screenshots/freemode-ped-maennlich.png)
+
+*Aufnahmen aus der Release-Version 0.1.3 (Windows).*
+
 ## Beta bis 13.12.2026, 18:00 Uhr (MEZ)
 
 1. Tritt dem **NIMAIUM-Discord** bei (**https://discord.gg/nimaium**) – die Mitgliedschaft ist Voraussetzung.
