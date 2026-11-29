@@ -25,10 +25,10 @@ Danach sind alle Testlizenzen gesperrt; deine Projekte bleiben erhalten.
 
 ## Hinweise
 
-- **Textur bearbeiten:** in der Bibliothek die Texturdatei (YTD) anklicken, nicht das Modell (YDD) – sonst erscheint die
-  Änderung nicht am 3D-Modell. Bekannter Fehler in 0.1.3; weitere bekannte Fehler stehen im Release.
+- **Aktuelle Version: [0.1.4](https://github.com/NiMA264/nima-clothing-studio-beta/releases/tag/v0.1.4-beta)** – behebt
+  Texturbearbeitung über die YDD, Boden, Outfit-Überlagerung und Körper unter Kleidung. Bekannte Punkte stehen im Release.
 - Unsignierter Beta-Build – Windows SmartScreen warnt. Nur nach Prüfsummenkontrolle ausführen.
 - Enthält keine Rockstar-/GTA-Originaldateien. Für den Freemode-Ped brauchst du eine eigene Extraktion aus deinem GTA V.
 - Keine FiveM-Ingame-Abnahme – Exporte nur auf eigenen Testservern verwenden.
 - Fehler und Wünsche bitte über **Feedback abgeben** im Discord, nicht als GitHub-Issue.
-- Teilnahmebedingungen und Datenschutzhinweis: [BETA-BEDINGUNGEN.md](https://github.com/NiMA264/nima-clothing-studio-beta/releases/download/v0.1.3-beta/BETA-BEDINGUNGEN.md)
+- Teilnahmebedingungen und Datenschutzhinweis: [BETA-BEDINGUNGEN.md](https://github.com/NiMA264/nima-clothing-studio-beta/releases/download/v0.1.4-beta/BETA-BEDINGUNGEN.md)
