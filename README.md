@@ -1,0 +1,22 @@
+# NiMa Clothing Studio – Public Beta
+
+GTA-V-/FiveM-Kleidung direkt am Freemode-Ped bearbeiten: YDD/YTD importieren, Textur mit Pinsel und Ebenen bemalen,
+sofort in 3D sehen, Projekt speichern und als FiveM-Ressource exportieren.
+
+Dieses Repository enthält **nur die Beta-Downloads** (unter [Releases](../../releases)) – keinen Quellcode.
+
+## Beta bis 13.12.2026, 18:00 Uhr (MEZ)
+
+1. Tritt dem **NIMAIUM-Discord** bei – die Mitgliedschaft ist Voraussetzung.
+2. Hol dir im Clothing-Studio-Kanal **#releases** über **Code holen** deinen persönlichen Testcode.
+3. Lade das Setup aus dem neuesten Release, prüfe die SHA-256-Prüfsumme und installiere.
+4. Gib vor dem Beta-Ende über **Feedback abgeben** deine Rückmeldung ab (Pflicht).
+
+Danach sind alle Testlizenzen gesperrt; deine Projekte bleiben erhalten.
+
+## Hinweise
+
+- Unsignierter Beta-Build – Windows SmartScreen warnt. Nur nach Prüfsummenkontrolle ausführen.
+- Enthält keine Rockstar-/GTA-Originaldateien. Für den Freemode-Ped brauchst du eine eigene Extraktion aus deinem GTA V.
+- Keine FiveM-Ingame-Abnahme – Exporte nur auf eigenen Testservern verwenden.
+- Fehler und Wünsche bitte über **Feedback abgeben** im Discord, nicht als GitHub-Issue.
