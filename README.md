@@ -20,3 +20,4 @@ Danach sind alle Testlizenzen gesperrt; deine Projekte bleiben erhalten.
 - Enthält keine Rockstar-/GTA-Originaldateien. Für den Freemode-Ped brauchst du eine eigene Extraktion aus deinem GTA V.
 - Keine FiveM-Ingame-Abnahme – Exporte nur auf eigenen Testservern verwenden.
 - Fehler und Wünsche bitte über **Feedback abgeben** im Discord, nicht als GitHub-Issue.
+- Teilnahmebedingungen und Datenschutzhinweis: [BETA-BEDINGUNGEN.md](https://github.com/NiMA264/nima-clothing-studio-beta/releases/download/v0.1.3-beta/BETA-BEDINGUNGEN.md)
