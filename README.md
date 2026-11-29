@@ -7,7 +7,7 @@ Dieses Repository enthält **nur die Beta-Downloads** (unter [Releases](../../re
 
 ## Beta bis 13.12.2026, 18:00 Uhr (MEZ)
 
-1. Tritt dem **NIMAIUM-Discord** bei – die Mitgliedschaft ist Voraussetzung.
+1. Tritt dem **NIMAIUM-Discord** bei (**https://discord.gg/nimaium**) – die Mitgliedschaft ist Voraussetzung.
 2. Hol dir im Clothing-Studio-Kanal **#releases** über **Code holen** deinen persönlichen Testcode.
 3. Lade das Setup aus dem neuesten Release, prüfe die SHA-256-Prüfsumme und installiere.
 4. Gib vor dem Beta-Ende über **Feedback abgeben** deine Rückmeldung ab (Pflicht).
