@@ -25,6 +25,8 @@ Danach sind alle Testlizenzen gesperrt; deine Projekte bleiben erhalten.
 
 ## Hinweise
 
+- **Textur bearbeiten:** in der Bibliothek die Texturdatei (YTD) anklicken, nicht das Modell (YDD) – sonst erscheint die
+  Änderung nicht am 3D-Modell. Bekannter Fehler in 0.1.3; weitere bekannte Fehler stehen im Release.
 - Unsignierter Beta-Build – Windows SmartScreen warnt. Nur nach Prüfsummenkontrolle ausführen.
 - Enthält keine Rockstar-/GTA-Originaldateien. Für den Freemode-Ped brauchst du eine eigene Extraktion aus deinem GTA V.
 - Keine FiveM-Ingame-Abnahme – Exporte nur auf eigenen Testservern verwenden.
